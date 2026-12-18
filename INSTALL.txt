@@ -1,0 +1,9 @@
+VIRTUAL EXPLORER V1.0 — INSTALLATION
+1. Extract the ZIP. Upload the individual files (not the ZIP or enclosing folder) to the root of https://github.com/cantii300-alt/virtual-explorer using Add file > Upload files. Commit to main.
+2. Repository Settings > Pages > Build and deployment > Deploy from a branch > main > /(root) > Save. Wait for GitHub to show the live URL.
+3. Expected URL: https://cantii300-alt.github.io/virtual-explorer/ (not verified live).
+4. Open the URL and select Demo mode to test the synthetic route, speed, directions and timer.
+5. For live mode, create a Google Cloud project, enable billing, Maps JavaScript API and Geocoding API. Create a browser API key. Restrict application to Websites: https://cantii300-alt.github.io/virtual-explorer/* (if referrer policy sends origin only, use https://cantii300-alt.github.io/*). Restrict APIs to Maps JavaScript API and Geocoding API. Configure quotas and billing alerts. Never commit the key to GitHub. Enter it in Settings > Connect. Browser keys are visible to the browser; restrictions are essential.
+6. Search a location and press Start. Use arrows to select available linked directions relative to heading. Down reverses direction. Distance is treadmill-model distance, not measured GPS distance. Imagery advances discretely and may lag. Route map incurs separate API usage. Internet is required for live mode.
+7. iPhone Safari: Share > Add to Home Screen > Add. Open the icon.
+8. Test 3, 5, 8, 10 and 12 km/h; pause/resume; reverse; junctions; coverage gaps; 90-minute workout; check Google billing. Live API and physical iPhone testing have not been performed.
